@@ -1,0 +1,17 @@
+# Rule: Certification Challenge — Evidence Map & Slide Generator (v4, deliverables/)
+
+## 🚫 File Safety
+Do **not** edit or overwrite README.md.  
+This rule only writes under `/deliverables/`.
+
+## Phase A — Self-Checklist
+Create or update `/deliverables/CERT_CHECKLIST.md`.
+
+## Phase B — Slide Extractor
+Create `/deliverables/CERT_SLIDES.md` with 9 slides total (1 intro, 1/task, 1 conclusion).
+
+## Procedure
+1. Identify 7 canonical tasks from the rubric.
+2. Map evidence and fill checklist.
+3. Write outputs only to `/deliverables/`.
+4. Never touch `README.md`.

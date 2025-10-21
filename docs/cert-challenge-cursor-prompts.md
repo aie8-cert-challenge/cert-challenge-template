@@ -1,6 +1,4 @@
-That’s **very close to ideal**, but since you’re now using the **v2 rule**, you can make the prompt slightly more explicit and compatible with both phases (checklist + slides).
-
-Here’s how to refine it depending on what you want Cursor to generate:
+Here’s how to refine the cursor prompt in th chat window depending on what you want Cursor to generate:
 
 ---
 
@@ -47,7 +45,3 @@ Keep the content concise and presentation-ready for a 5-minute Loom video.
 * Always include **the full rule name with (v2)** so Cursor loads the updated version.
 * Mention **@cert-challenge-grading/** when it exists, so Cursor prioritizes that directory for rubric references.
 * Keep verbs explicit (“Create /CERT_CHECKLIST.md”, “Then generate /CERT_SLIDES.md”) to guide Cursor’s multi-file output.
-
----
-
-Would you like me to give you a short **Command Palette version** (a one-liner you can paste into Cursor’s sidebar for quick access)?
